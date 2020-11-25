@@ -51,6 +51,10 @@ Followed by `nvidia-docker2`:
 
     sudo apt-get install nvidia-docker2
 
+Unable to locate package nvidia-docker2 ISSUE
+https://github.com/NVIDIA/nvidia-docker/issues/716#issuecomment-384993780
+I fixed the issue by adding the repository at first from here https://nvidia.github.io/nvidia-docker/
+
 **Docker Engine setup:**
 
 To register the nvidia runtime, use either method below on Ubuntu 16.04LTS+. It is recommended that you use the systemd drop-in file method to prevent docker upgrades from directly overwriting the docker daemon configuration file.
